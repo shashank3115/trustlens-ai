@@ -1,4 +1,10 @@
 # TrustLens AI
+![Powered by AWS](https://img.shields.io/badge/Powered%20by-AWS-orange?logo=amazonaws&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-Cloud-orange?logo=amazonaws&logoColor=white)
+![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-GenAI-blue)
+![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-Serverless-orange?logo=awslambda&logoColor=white)
+![Amazon Q](https://img.shields.io/badge/Amazon%20Q-AI-green)
+
 
 **Track:** Student Track – AI for Communities, Access & Public Impact  
 **Team:** CYGNUS  
@@ -141,8 +147,8 @@ Trust scores and explanations are presented to users through intuitive visualiza
 
 ## Team
 
-**Team Name:** TrustLens AI  
-**Team Leader:** Shashank Padmasale
+**Team Name:** CYGNUS 
+**Team Leader:** Shashank Padmasali
 
 ---
 
